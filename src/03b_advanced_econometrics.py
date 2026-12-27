@@ -1,6 +1,6 @@
 """
 03b_advanced_econometrics.py
-Advanced econometric & diagnostic extensions for Project 1 (Global Findex 2021 India):
+Advanced econometric & diagnostic extensions for Global Findex 2021 (India):
   1. Nonlinear Blinder-Oaxaca / Fairlie (2005) decomposition (Gender & Rural gaps)
   2. Stage-by-stage conditional funnel (hurdle) logit models (4 stages)
   3. 5-fold stratified CV ROC, Precision-Recall, and Calibration curves + RF feature importance

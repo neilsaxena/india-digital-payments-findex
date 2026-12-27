@@ -22,7 +22,7 @@ An econometric and behavioral analytics study examining India's "access-to-activ
 ## Repository Structure
 
 ```text
-project_1/
+india-digital-payments-findex/
 ├── data/
 │   └── micro_ind.csv                     # Raw World Bank Global Findex 2021 India microdata (N=3,000)
 ├── requirements.txt                      # Python dependencies
@@ -34,7 +34,7 @@ project_1/
 │   ├── 03b_advanced_econometrics.py      # Fairlie/Yun decomposition, 4-stage hurdle models, CV curves & predictor coefs
 │   ├── 04_visualizations.py              # Publication-grade 300-DPI PNG figures (fig1–fig6) & Plotly HTML
 │   ├── 04b_advanced_visualizations.py    # Decomposition/hurdle & ROC/PR/Calibration figures (fig7–fig8)
-│   ├── 05_build_html_dashboard.py        # Builds the self-contained offline HTML/CSS/JS dashboard
+│   ├── 05_build_html_dashboard.py        # Builds the interactive HTML/CSS/JS dashboard
 │   └── 06_export_pdf.py                  # Exports publication-grade PDF research brief via headless Chrome
 ├── dashboard/
 │   └── index.html                        # Self-contained interactive light-theme dashboard (zero server needed)

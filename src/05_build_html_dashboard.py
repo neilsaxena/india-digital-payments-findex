@@ -1,7 +1,7 @@
 """
 05_build_html_dashboard.py
 Builds a 100% self-contained, offline-ready HTML/CSS/JS analytics dashboard
-(modern light theme, zero external CDN dependencies) from Project 1 outputs.
+(modern light theme, zero external CDN dependencies) from analysis outputs.
 
 Output: dashboard/index.html
 """

@@ -1,6 +1,6 @@
 """
 06_export_pdf.py
-Renders the Project 1 Research Brief into a publication-grade A4 PDF
+Renders the Global Findex 2021 (India) Research Brief into a publication-grade A4 PDF
 (report/Global_Findex_India_2021_Brief.pdf) with all 8 300-DPI figures embedded as
 base64 data URIs via headless Google Chrome.
 """
