@@ -2,6 +2,8 @@
 
 An econometric and behavioral analytics study examining India's "access-to-active-merchant" inclusion gap using nationally representative, survey-weighted microdata (**$N = 3,000$ Indian adults, 119 variables**). Features Taylor-linearized inference, Rao-Scott design-adjusted $\chi^2$ tests, sequential survey-weighted logistic regressions, Delta-method Average Marginal Effects (AMEs), 5-fold cross-validation, and RCT power calculations.
 
+**Deliverables:** [Research Brief (PDF)](report/Global_Findex_India_2021_Brief.pdf) · [Markdown Brief](report/Global_Findex_India_2021_Brief.md) · [Interactive Dashboard (Live)](https://neilsaxena.github.io/india-digital-payments-findex/dashboard/index.html)
+
 ---
 
 ## Key Empirical Highlights
@@ -16,6 +18,17 @@ An econometric and behavioral analytics study examining India's "access-to-activ
 | **Unequal Internet Dividend** | Significant `Female × Internet` interaction ($OR = 0.533, p = 0.0012$): internet access lifts men **$+32.6$ pp** vs. women **$+18.7$ pp** |
 | **Post-COVID Shift vs. Cash Stickiness** | **64.1%** of in-store mobile payers started post-COVID, yet **45.8%** of online buyers still prefer Cash on Delivery |
 | **Out-of-Sample Model Validation** | Weighted Logistic Regression achieves **0.8650 ROC-AUC** on merchant payments (5-fold CV), outperforming Random Forest (0.8559) & Gradient Boosting (0.8410) |
+
+![India financial and digital inclusion funnel](outputs/figures/fig1_inclusion_funnel.png)
+
+![Nonlinear gap decomposition and 4-stage hurdle funnel](outputs/figures/fig7_decomposition_and_hurdle.png)
+
+---
+
+## Methodological Notes
+
+- **Survey Weights (`wgt`)**: All descriptive metrics, $\chi^2$ tests (Kish effective-$n$ Rao-Scott adjustment), logistic regressions (`freq_weights=wgt_norm` with `HC1` sandwich SEs), and cross-validation scores apply World Bank post-stratification weights.
+- **Avoidance of Definitional Tautology**: In Global Findex, `anydigpayment` mechanically incorporates digital wage and government-transfer receipts. Those payment-rail variables are therefore excluded from the `used_any_digpay` regression RHS and validly tested as spillover predictors on `used_merchant_digpay`.
 
 ---
 
@@ -37,7 +50,7 @@ india-digital-payments-findex/
 │   ├── 05_build_html_dashboard.py        # Builds the interactive HTML/CSS/JS dashboard
 │   └── 06_export_pdf.py                  # Exports publication-grade PDF research brief via headless Chrome
 ├── dashboard/
-│   └── index.html                        # Self-contained interactive light-theme dashboard (zero server needed)
+│   └── index.html                        # Interactive light-theme dashboard (zero server needed)
 ├── outputs/
 │   ├── cleaned_findex_india.csv          # Cleaned dataset (3,000 x 83 cols)
 │   ├── tables/                           # 19 statistical, econometric, decomposition & diagnostic outputs
@@ -67,16 +80,9 @@ python src/04b_advanced_visualizations.py
 python src/05_build_html_dashboard.py
 python src/06_export_pdf.py
 
-# 3. Open the self-contained interactive dashboard directly in any browser
+# 3. Open the interactive dashboard in any browser
 open dashboard/index.html
 ```
-
----
-
-## Methodological Notes
-- **Survey Weights (`wgt`)**: All descriptive metrics, $\chi^2$ tests (Kish effective-$n$ Rao-Scott adjustment), logistic regressions (`freq_weights=wgt_norm` with `HC1` sandwich SEs), and cross-validation scores apply World Bank post-stratification weights.
-- **Avoidance of Definitional Tautology**: In Global Findex, `anydigpayment` mechanically incorporates digital wage and government-transfer receipts. Those payment-rail variables are therefore excluded from the `used_any_digpay` regression RHS and validly tested as spillover predictors on `used_merchant_digpay`.
-- **Full Research Brief**: See [report/Global_Findex_India_2021_Brief.md](report/Global_Findex_India_2021_Brief.md).
 
 ---
 
