@@ -2,7 +2,7 @@
 
 An econometric and behavioral analytics study examining India's "access-to-active-merchant" inclusion gap using nationally representative, survey-weighted microdata (**$N = 3,000$ Indian adults, 119 variables**). Features Taylor-linearized inference, Rao-Scott design-adjusted $\chi^2$ tests, sequential survey-weighted logistic regressions, Delta-method Average Marginal Effects (AMEs), 5-fold cross-validation, and RCT power calculations.
 
-**Deliverables:** [Research Brief (PDF)](report/Global_Findex_India_2021_Brief.pdf) · [Markdown Brief](report/Global_Findex_India_2021_Brief.md) · [Interactive Dashboard (Live)](https://neilsaxena.github.io/india-digital-payments-findex/dashboard/index.html)
+**Deliverables:** [Research Brief (PDF)](report/Global_Findex_India_2021_Brief.pdf) · [Interactive Dashboard (Live)](https://neilsaxena.github.io/india-digital-payments-findex/dashboard/index.html)
 
 ---
 
