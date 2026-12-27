@@ -1,0 +1,5 @@
+outcome,interaction_term,coef,se_hc1,odds_ratio,p_value
+used_any_digpay,is_female:is_rural,0.2879,0.1725,1.334,0.0951
+used_any_digpay,is_female:has_internet,-0.6294,0.1944,0.533,0.0012
+used_merchant_digpay,is_female:is_rural,-0.3658,0.3123,0.694,0.2414
+used_merchant_digpay,is_female:has_internet,-0.2767,0.3234,0.758,0.3922

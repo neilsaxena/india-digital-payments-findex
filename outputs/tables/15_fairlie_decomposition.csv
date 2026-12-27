@@ -1,0 +1,5 @@
+gap_label,outcome,group_a_pct,group_b_pct,total_gap_pp,explained_pp,unexplained_pp,explained_share_pct,unexplained_share_pct,n_a,n_b
+Gender Gap (Male − Female),used_merchant_digpay,18.0,5.65,12.36,10.2,2.16,82.5,17.5,1594,1370
+Gender Gap (Male − Female),used_any_digpay,41.76,28.06,13.7,12.7,1.0,92.7,7.3,1594,1370
+Rural-Urban Gap (Urban − Rural),used_merchant_digpay,16.84,7.79,9.05,8.72,0.33,96.3,3.7,1241,1723
+Rural-Urban Gap (Urban − Rural),used_any_digpay,40.28,30.6,9.68,9.74,-0.07,100.7,-0.7,1241,1723

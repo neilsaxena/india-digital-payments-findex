@@ -1,0 +1,6 @@
+experiment,baseline_rate_pct,target_lift_pp,target_endline_pct,n_per_arm_80pct_power,total_n_2arm
+Exp 1: Assisted UPI Merchant Onboarding (Rural Women),3.11,3.0,6.11,767,1534
+"Exp 1b: Assisted UPI Merchant Onboarding (Rural Women, larger lift)",3.11,5.0,8.11,332,664
+Exp 2: Behavioral Nudges + Female Agent Activation (Dormant Female FI Accounts),57.6,6.0,63.6,1040,2080
+Exp 3: Trust/Cashback Micro-Incentive for Connected Women (Mobile+Internet -> Merchant Pay),23.25,6.0,29.25,844,1688
+Exp 4: Utility/Wage Rail Digitization in Rural Towns (Any Digital Payment),30.39,6.0,36.39,969,1938

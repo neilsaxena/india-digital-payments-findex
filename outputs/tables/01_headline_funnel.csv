@@ -1,0 +1,17 @@
+indicator,label,n,n_eff,unweighted_pct,weighted_pct,se_pct,ci_low,ci_high
+has_account,Any Financial/Mobile Account,3000,2230.8,79.07,77.53,0.9,75.77,79.28
+has_fi_account,Formal Financial Institution Account,3000,2230.8,78.83,77.3,0.9,75.54,79.06
+has_mob_account,Mobile Money Account,3000,2230.8,12.13,10.44,0.62,9.23,11.65
+is_dormant_fi_account,Dormant FI Account (Conditional on FI Holders),2328,1713.9,35.31,36.09,1.16,33.81,38.37
+used_any_digpay,Any Digital Payment (Past 12m),3000,2230.8,36.53,34.93,1.0,32.96,36.9
+used_merchant_digpay,Digital Merchant Payment (Past 12m),3000,2230.8,13.7,11.9,0.66,10.62,13.19
+paid_instore_mob,In-Store Mobile Payment (Past 12m),3000,2230.8,10.27,8.41,0.55,7.34,9.49
+paid_bills_online,Paid Bills Online (Past 12m),3000,2230.8,11.37,9.87,0.61,8.68,11.06
+sent_p2p_online,Sent P2P Transfer Online (Past 12m),3000,2230.8,12.27,10.24,0.6,9.06,11.42
+bought_online,Bought Goods Online (Past 12m),3000,2230.8,9.97,8.28,0.55,7.21,9.36
+has_debit_card,Owns Debit/ATM Card,3000,2230.8,29.47,27.07,0.93,25.25,28.88
+used_debit_card,Used Debit Card (Past 12m),3000,2230.8,13.67,12.29,0.68,10.97,13.62
+saved_any,Saved Money (Any Method),3000,2230.8,24.93,23.55,0.89,21.81,25.29
+saved_formal,Saved at Financial Institution,3000,2230.8,13.93,12.75,0.68,11.41,14.09
+borrowed_any,Borrowed Money (Any Method),3000,2230.8,45.43,44.79,1.05,42.73,46.86
+borrowed_formal,Borrowed from Financial Institution,3000,2230.8,9.67,9.53,0.63,8.3,10.76

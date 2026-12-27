@@ -1,0 +1,7 @@
+outcome,model,roc_auc_weighted,pr_auc_weighted,brier_weighted,log_loss_weighted
+used_any_digpay,Logistic Regression (Weighted),0.7278,0.6169,0.1917,0.5668
+used_any_digpay,Random Forest (Weighted),0.7232,0.6081,0.1937,0.5729
+used_any_digpay,Gradient Boosting (Weighted),0.7166,0.599,0.1957,0.5812
+used_merchant_digpay,Logistic Regression (Weighted),0.865,0.5192,0.0758,0.2573
+used_merchant_digpay,Random Forest (Weighted),0.8559,0.497,0.0779,0.2646
+used_merchant_digpay,Gradient Boosting (Weighted),0.841,0.4806,0.0791,0.279

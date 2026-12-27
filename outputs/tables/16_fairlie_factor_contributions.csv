@@ -1,0 +1,21 @@
+gap_label,outcome,block,contribution_pp,share_of_total_gap_pct,share_of_explained_pct
+Gender Gap (Male − Female),used_merchant_digpay,Digital Access (Mobile & Internet),2.79,22.6,27.3
+Gender Gap (Male − Female),used_merchant_digpay,Education,1.23,10.0,12.1
+Gender Gap (Male − Female),used_merchant_digpay,Income & Workforce,1.9,15.3,18.6
+Gender Gap (Male − Female),used_merchant_digpay,"Financial Ecosystem (Debit, Savings, Rails)",4.17,33.8,40.9
+Gender Gap (Male − Female),used_merchant_digpay,Age & Rurality,0.11,0.9,1.1
+Gender Gap (Male − Female),used_any_digpay,Digital Access (Mobile & Internet),4.87,35.5,38.3
+Gender Gap (Male − Female),used_any_digpay,Education,0.68,4.9,5.3
+Gender Gap (Male − Female),used_any_digpay,Income & Workforce,1.75,12.8,13.8
+Gender Gap (Male − Female),used_any_digpay,Financial Ecosystem (Debit & Savings),5.45,39.8,42.9
+Gender Gap (Male − Female),used_any_digpay,Age & Rurality,-0.05,-0.3,-0.4
+Rural-Urban Gap (Urban − Rural),used_merchant_digpay,Digital Access (Mobile & Internet),1.73,19.1,19.9
+Rural-Urban Gap (Urban − Rural),used_merchant_digpay,Education,1.16,12.8,13.3
+Rural-Urban Gap (Urban − Rural),used_merchant_digpay,Income & Workforce,1.08,11.9,12.4
+Rural-Urban Gap (Urban − Rural),used_merchant_digpay,"Financial Ecosystem (Debit, Savings, Rails)",4.37,48.3,50.1
+Rural-Urban Gap (Urban − Rural),used_merchant_digpay,Age & Gender,0.38,4.2,4.3
+Rural-Urban Gap (Urban − Rural),used_any_digpay,Digital Access (Mobile & Internet),3.27,33.8,33.6
+Rural-Urban Gap (Urban − Rural),used_any_digpay,Education,0.7,7.2,7.2
+Rural-Urban Gap (Urban − Rural),used_any_digpay,Income & Workforce,0.98,10.1,10.1
+Rural-Urban Gap (Urban − Rural),used_any_digpay,Financial Ecosystem (Debit & Savings),6.15,63.5,63.1
+Rural-Urban Gap (Urban − Rural),used_any_digpay,Age & Gender,-1.35,-14.0,-13.9

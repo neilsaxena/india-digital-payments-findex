@@ -1,0 +1,71 @@
+module,variable,reason,slice,n,unweighted_pct,weighted_pct,se_pct,ci_low,ci_high
+Unbanked Barriers,unbanked_family_has,Family member already has an account,Overall,659,52.35,52.07,2.22,47.72,56.42
+Unbanked Barriers,unbanked_family_has,Family member already has an account,Female,305,53.77,53.31,3.22,46.99,59.63
+Unbanked Barriers,unbanked_family_has,Family member already has an account,Male,354,51.13,50.91,3.06,44.91,56.91
+Unbanked Barriers,unbanked_family_has,Family member already has an account,Rural,368,52.72,51.25,3.0,45.37,57.13
+Unbanked Barriers,unbanked_family_has,Family member already has an account,Urban,291,51.89,53.0,3.3,46.55,59.46
+Unbanked Barriers,unbanked_too_far,Financial institution is too far away,Overall,663,45.85,44.12,2.19,39.82,48.42
+Unbanked Barriers,unbanked_too_far,Financial institution is too far away,Female,307,43.97,41.89,3.16,35.69,48.09
+Unbanked Barriers,unbanked_too_far,Financial institution is too far away,Male,356,47.47,46.18,3.04,40.22,52.14
+Unbanked Barriers,unbanked_too_far,Financial institution is too far away,Rural,374,51.87,50.17,2.98,44.33,56.01
+Unbanked Barriers,unbanked_too_far,Financial institution is too far away,Urban,289,38.06,37.08,3.19,30.83,43.32
+Unbanked Barriers,unbanked_too_expensive,Financial services are too expensive,Overall,637,44.9,45.66,2.25,41.25,50.08
+Unbanked Barriers,unbanked_too_expensive,Financial services are too expensive,Female,297,45.12,45.79,3.27,39.39,52.2
+Unbanked Barriers,unbanked_too_expensive,Financial services are too expensive,Male,340,44.71,45.54,3.12,39.43,51.65
+Unbanked Barriers,unbanked_too_expensive,Financial services are too expensive,Rural,350,48.29,48.37,3.07,42.34,54.4
+Unbanked Barriers,unbanked_too_expensive,Financial services are too expensive,Urban,287,40.77,42.69,3.32,36.19,49.19
+Unbanked Barriers,unbanked_lack_money,Not enough money to use an account,Overall,662,36.71,36.27,2.13,32.1,40.43
+Unbanked Barriers,unbanked_lack_money,Not enough money to use an account,Female,306,35.95,35.04,3.07,29.02,41.07
+Unbanked Barriers,unbanked_lack_money,Not enough money to use an account,Male,356,37.36,37.39,2.95,31.62,43.17
+Unbanked Barriers,unbanked_lack_money,Not enough money to use an account,Rural,371,38.27,37.86,2.9,32.18,43.53
+Unbanked Barriers,unbanked_lack_money,Not enough money to use an account,Urban,291,34.71,34.43,3.13,28.3,40.57
+Unbanked Barriers,unbanked_lack_trust,Lack of trust in financial institutions,Overall,649,31.43,33.53,2.14,29.34,37.73
+Unbanked Barriers,unbanked_lack_trust,Lack of trust in financial institutions,Female,302,33.44,35.39,3.17,29.16,41.61
+Unbanked Barriers,unbanked_lack_trust,Lack of trust in financial institutions,Male,347,29.68,31.8,2.88,26.15,37.45
+Unbanked Barriers,unbanked_lack_trust,Lack of trust in financial institutions,Rural,360,33.61,36.39,2.96,30.59,42.19
+Unbanked Barriers,unbanked_lack_trust,Lack of trust in financial institutions,Urban,289,28.72,30.34,3.09,24.29,36.38
+Unbanked Barriers,unbanked_no_need,No need for financial services,Overall,657,29.07,30.39,2.07,26.34,34.44
+Unbanked Barriers,unbanked_no_need,No need for financial services,Female,305,29.51,30.58,3.02,24.65,36.5
+Unbanked Barriers,unbanked_no_need,No need for financial services,Male,352,28.69,30.22,2.83,24.67,35.78
+Unbanked Barriers,unbanked_no_need,No need for financial services,Rural,365,30.41,31.19,2.79,25.72,36.66
+Unbanked Barriers,unbanked_no_need,No need for financial services,Urban,292,27.4,29.49,3.08,23.46,35.53
+Unbanked Barriers,unbanked_no_docs,Lack necessary documentation,Overall,661,26.78,27.53,2.0,23.61,31.44
+Unbanked Barriers,unbanked_no_docs,Lack necessary documentation,Female,306,27.78,26.73,2.82,21.21,32.25
+Unbanked Barriers,unbanked_no_docs,Lack necessary documentation,Male,355,25.92,28.26,2.82,22.73,33.8
+Unbanked Barriers,unbanked_no_docs,Lack necessary documentation,Rural,367,27.25,27.76,2.71,22.46,33.07
+Unbanked Barriers,unbanked_no_docs,Lack necessary documentation,Urban,294,26.19,27.26,2.96,21.46,33.06
+Unbanked Barriers,unbanked_religious,Religious reasons,Overall,657,13.09,14.48,1.64,11.28,17.69
+Unbanked Barriers,unbanked_religious,Religious reasons,Female,306,13.73,15.82,2.49,10.94,20.69
+Unbanked Barriers,unbanked_religious,Religious reasons,Male,351,12.54,13.24,2.15,9.03,17.45
+Unbanked Barriers,unbanked_religious,Religious reasons,Rural,367,11.72,12.38,2.03,8.39,16.37
+Unbanked Barriers,unbanked_religious,Religious reasons,Urban,290,14.83,16.9,2.62,11.77,22.03
+Unbanked Barriers,unbanked_can_use_alone,Could use an account alone without help,Overall,606,26.73,26.59,2.07,22.53,30.64
+Unbanked Barriers,unbanked_can_use_alone,Could use an account alone without help,Female,285,20.7,20.76,2.77,15.34,26.18
+Unbanked Barriers,unbanked_can_use_alone,Could use an account alone without help,Male,321,32.09,32.14,3.02,26.22,38.07
+Unbanked Barriers,unbanked_can_use_alone,Could use an account alone without help,Rural,339,23.89,24.12,2.71,18.8,29.44
+Unbanked Barriers,unbanked_can_use_alone,Could use an account alone without help,Urban,267,30.34,29.4,3.16,23.2,35.6
+Dormant Account Reasons,dormant_too_far,Bank/FI is too far away,Overall,812,49.26,49.58,2.03,45.6,53.56
+Dormant Account Reasons,dormant_too_far,Bank/FI is too far away,Female,448,51.12,50.91,2.7,45.61,56.2
+Dormant Account Reasons,dormant_too_far,Bank/FI is too far away,Male,364,46.98,47.82,3.08,41.79,53.85
+Dormant Account Reasons,dormant_too_far,Bank/FI is too far away,Rural,519,57.23,58.79,2.49,53.9,63.68
+Dormant Account Reasons,dormant_too_far,Bank/FI is too far away,Urban,293,35.15,35.48,3.2,29.2,41.77
+Dormant Account Reasons,dormant_lack_trust,Lack of trust in financial institutions,Overall,810,48.52,48.44,2.03,44.46,52.42
+Dormant Account Reasons,dormant_lack_trust,Lack of trust in financial institutions,Female,449,50.11,49.14,2.7,43.85,54.43
+Dormant Account Reasons,dormant_lack_trust,Lack of trust in financial institutions,Male,361,46.54,47.51,3.09,41.46,53.56
+Dormant Account Reasons,dormant_lack_trust,Lack of trust in financial institutions,Rural,519,51.83,52.4,2.55,47.4,57.41
+Dormant Account Reasons,dormant_lack_trust,Lack of trust in financial institutions,Urban,291,42.61,42.31,3.31,35.82,48.79
+Dormant Account Reasons,dormant_no_need,No need for an account,Overall,809,46.48,47.06,2.03,43.08,51.04
+Dormant Account Reasons,dormant_no_need,No need for an account,Female,449,49.89,49.22,2.7,43.93,54.51
+Dormant Account Reasons,dormant_no_need,No need for an account,Male,360,42.22,44.17,3.09,38.13,50.22
+Dormant Account Reasons,dormant_no_need,No need for an account,Rural,516,51.55,54.0,2.55,49.0,58.99
+Dormant Account Reasons,dormant_no_need,No need for an account,Urban,293,37.54,36.46,3.18,30.22,42.7
+Dormant Account Reasons,dormant_lack_money,Not enough money to use it,Overall,814,38.45,36.78,1.94,32.98,40.59
+Dormant Account Reasons,dormant_lack_money,Not enough money to use it,Female,451,37.47,35.36,2.54,30.38,40.34
+Dormant Account Reasons,dormant_lack_money,Not enough money to use it,Male,363,39.67,38.67,3.0,32.79,44.54
+Dormant Account Reasons,dormant_lack_money,Not enough money to use it,Rural,520,38.46,35.4,2.4,30.68,40.11
+Dormant Account Reasons,dormant_lack_money,Not enough money to use it,Urban,294,38.44,38.9,3.25,32.53,45.26
+Dormant Account Reasons,dormant_uncomfortable,Not comfortable using it alone,Overall,808,28.09,29.84,1.88,26.14,33.53
+Dormant Account Reasons,dormant_uncomfortable,Not comfortable using it alone,Female,446,26.46,26.28,2.37,21.63,30.94
+Dormant Account Reasons,dormant_uncomfortable,Not comfortable using it alone,Male,362,30.11,34.54,3.0,28.65,40.43
+Dormant Account Reasons,dormant_uncomfortable,Not comfortable using it alone,Rural,515,29.32,31.11,2.4,26.42,35.81
+Dormant Account Reasons,dormant_uncomfortable,Not comfortable using it alone,Urban,293,25.94,27.9,3.05,21.92,33.89

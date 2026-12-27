@@ -1,0 +1,41 @@
+dimension,dimension_val,gender,outcome,n,weighted_pct,se_pct,ci_low,ci_high
+area,Rural,Female,has_account,852,78.61,1.66,75.37,81.86
+area,Rural,Female,is_dormant_fi_account,677,46.87,2.23,42.51,51.24
+area,Rural,Female,used_any_digpay,852,25.86,1.75,22.43,29.28
+area,Rural,Female,used_merchant_digpay,852,3.11,0.62,1.9,4.33
+area,Urban,Female,has_account,530,76.16,2.07,72.1,80.22
+area,Urban,Female,is_dormant_fi_account,395,36.31,2.72,30.98,41.64
+area,Urban,Female,used_any_digpay,530,30.76,2.24,26.37,35.16
+area,Urban,Female,used_merchant_digpay,530,9.05,1.27,6.56,11.55
+area,Rural,Male,has_account,898,75.85,1.75,72.41,79.29
+area,Rural,Male,is_dormant_fi_account,696,34.14,2.19,29.84,38.43
+area,Rural,Male,used_any_digpay,898,35.15,1.86,31.5,38.79
+area,Rural,Male,used_merchant_digpay,898,12.55,1.23,10.13,14.96
+area,Urban,Male,has_account,720,79.2,1.74,75.79,82.61
+area,Urban,Male,is_dormant_fi_account,560,26.25,2.12,22.1,30.41
+area,Urban,Male,used_any_digpay,720,47.83,2.13,43.65,52.01
+area,Urban,Male,used_merchant_digpay,720,22.99,1.77,19.53,26.46
+digital_access_tier,No Mobile Phone,Female,has_account,549,71.71,2.11,67.58,75.84
+digital_access_tier,No Mobile Phone,Female,is_dormant_fi_account,377,53.21,2.89,47.56,58.87
+digital_access_tier,No Mobile Phone,Female,used_any_digpay,549,20.97,2.02,17.02,24.93
+digital_access_tier,No Mobile Phone,Female,used_merchant_digpay,549,1.52,0.6,0.35,2.69
+digital_access_tier,Mobile Only (No Internet),Female,has_account,551,79.41,2.08,75.33,83.48
+digital_access_tier,Mobile Only (No Internet),Female,is_dormant_fi_account,446,39.73,2.64,34.55,44.9
+digital_access_tier,Mobile Only (No Internet),Female,used_any_digpay,551,26.9,2.21,22.56,31.24
+digital_access_tier,Mobile Only (No Internet),Female,used_merchant_digpay,551,2.67,0.84,1.01,4.32
+digital_access_tier,Mobile + Internet,Female,has_account,272,88.79,2.33,84.23,93.35
+digital_access_tier,Mobile + Internet,Female,is_dormant_fi_account,242,25.04,3.44,18.29,31.78
+digital_access_tier,Mobile + Internet,Female,used_any_digpay,272,49.09,3.58,42.07,56.1
+digital_access_tier,Mobile + Internet,Female,used_merchant_digpay,272,23.25,2.8,17.77,28.74
+digital_access_tier,No Mobile Phone,Male,has_account,358,62.88,2.87,57.25,68.51
+digital_access_tier,No Mobile Phone,Male,is_dormant_fi_account,220,50.85,3.79,43.42,58.28
+digital_access_tier,No Mobile Phone,Male,used_any_digpay,358,20.41,2.42,15.66,25.16
+digital_access_tier,No Mobile Phone,Male,used_merchant_digpay,358,2.16,1.0,0.2,4.12
+digital_access_tier,Mobile Only (No Internet),Male,has_account,575,77.89,2.05,73.87,81.91
+digital_access_tier,Mobile Only (No Internet),Male,is_dormant_fi_account,443,35.36,2.68,30.11,40.61
+digital_access_tier,Mobile Only (No Internet),Male,used_any_digpay,575,32.48,2.29,28.0,36.97
+digital_access_tier,Mobile Only (No Internet),Male,used_merchant_digpay,575,6.88,1.28,4.37,9.39
+digital_access_tier,Mobile + Internet,Male,has_account,670,87.24,1.59,84.13,90.35
+digital_access_tier,Mobile + Internet,Male,is_dormant_fi_account,582,15.68,1.83,12.1,19.27
+digital_access_tier,Mobile + Internet,Male,used_any_digpay,670,65.03,2.22,60.68,69.38
+digital_access_tier,Mobile + Internet,Male,used_merchant_digpay,670,39.34,2.24,34.95,43.73

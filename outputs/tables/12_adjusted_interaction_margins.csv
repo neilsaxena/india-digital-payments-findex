@@ -1,0 +1,17 @@
+outcome,panel,gender,condition,adj_pred_pct
+used_any_digpay,Gender x Area (Adjusted),Female,Rural,32.88
+used_any_digpay,Gender x Area (Adjusted),Female,Urban,33.14
+used_any_digpay,"Gender x Internet (Among Mobile Owners, Adjusted)",Female,Mobile Only (No Internet),30.37
+used_any_digpay,"Gender x Internet (Among Mobile Owners, Adjusted)",Female,Mobile + Internet,49.02
+used_any_digpay,Gender x Area (Adjusted),Male,Rural,33.04
+used_any_digpay,Gender x Area (Adjusted),Male,Urban,38.65
+used_any_digpay,"Gender x Internet (Among Mobile Owners, Adjusted)",Male,Mobile Only (No Internet),29.13
+used_any_digpay,"Gender x Internet (Among Mobile Owners, Adjusted)",Male,Mobile + Internet,61.75
+used_merchant_digpay,Gender x Area (Adjusted),Female,Rural,6.81
+used_merchant_digpay,Gender x Area (Adjusted),Female,Urban,10.65
+used_merchant_digpay,"Gender x Internet (Among Mobile Owners, Adjusted)",Female,Mobile Only (No Internet),4.76
+used_merchant_digpay,"Gender x Internet (Among Mobile Owners, Adjusted)",Female,Mobile + Internet,15.72
+used_merchant_digpay,Gender x Area (Adjusted),Male,Rural,12.24
+used_merchant_digpay,Gender x Area (Adjusted),Male,Urban,14.24
+used_merchant_digpay,"Gender x Internet (Among Mobile Owners, Adjusted)",Male,Mobile Only (No Internet),6.75
+used_merchant_digpay,"Gender x Internet (Among Mobile Owners, Adjusted)",Male,Mobile + Internet,25.5

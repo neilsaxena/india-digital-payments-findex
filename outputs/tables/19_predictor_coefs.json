@@ -1,0 +1,71 @@
+{
+  "is_dormant_fi_account": {
+    "pseudo_r2": 0.0904,
+    "n": 2306,
+    "params": {
+      "Intercept": 0.499804,
+      "C(age_group, Treatment('15-24 (Youth)'))[T.25-34 (Young Adult)]": -0.000948,
+      "C(age_group, Treatment('15-24 (Youth)'))[T.35-49 (Mid-Career)]": -0.263367,
+      "C(age_group, Treatment('15-24 (Youth)'))[T.50+ (Older Adult)]": -0.587068,
+      "C(educ_label, Treatment('Primary or less'))[T.Secondary]": -0.176465,
+      "C(educ_label, Treatment('Primary or less'))[T.Tertiary or more]": -0.450557,
+      "C(inc_q, Treatment(1))[T.2]": 0.058201,
+      "C(inc_q, Treatment(1))[T.3]": 0.075194,
+      "C(inc_q, Treatment(1))[T.4]": -0.514398,
+      "C(inc_q, Treatment(1))[T.5]": -0.666691,
+      "is_female": 0.054124,
+      "is_rural": 0.110815,
+      "in_workforce": -0.216236,
+      "owns_mobile": -0.530933,
+      "has_internet": -0.759349
+    }
+  },
+  "used_any_digpay": {
+    "pseudo_r2": 0.2224,
+    "n": 2964,
+    "params": {
+      "Intercept": -2.347778,
+      "C(age_group, Treatment('15-24 (Youth)'))[T.25-34 (Young Adult)]": 0.316811,
+      "C(age_group, Treatment('15-24 (Youth)'))[T.35-49 (Mid-Career)]": 0.649245,
+      "C(age_group, Treatment('15-24 (Youth)'))[T.50+ (Older Adult)]": 1.121823,
+      "C(educ_label, Treatment('Primary or less'))[T.Secondary]": 0.1122,
+      "C(educ_label, Treatment('Primary or less'))[T.Tertiary or more]": 0.518039,
+      "C(inc_q, Treatment(1))[T.2]": -0.056835,
+      "C(inc_q, Treatment(1))[T.3]": -0.197164,
+      "C(inc_q, Treatment(1))[T.4]": 0.131893,
+      "C(inc_q, Treatment(1))[T.5]": 0.175135,
+      "is_female": -0.071353,
+      "is_rural": 0.004556,
+      "in_workforce": 0.156263,
+      "owns_mobile": 0.218605,
+      "has_internet": 0.99909,
+      "has_debit_card": 1.675798,
+      "saved_formal": 0.864236
+    }
+  },
+  "used_merchant_digpay": {
+    "pseudo_r2": 0.4742,
+    "n": 2964,
+    "params": {
+      "Intercept": -5.12973,
+      "C(age_group, Treatment('15-24 (Youth)'))[T.25-34 (Young Adult)]": -0.092836,
+      "C(age_group, Treatment('15-24 (Youth)'))[T.35-49 (Mid-Career)]": -0.22927,
+      "C(age_group, Treatment('15-24 (Youth)'))[T.50+ (Older Adult)]": -0.082998,
+      "C(educ_label, Treatment('Primary or less'))[T.Secondary]": 0.806422,
+      "C(educ_label, Treatment('Primary or less'))[T.Tertiary or more]": 1.204778,
+      "C(inc_q, Treatment(1))[T.2]": -0.233506,
+      "C(inc_q, Treatment(1))[T.3]": -0.171617,
+      "C(inc_q, Treatment(1))[T.4]": 0.062554,
+      "C(inc_q, Treatment(1))[T.5]": 0.501252,
+      "is_female": -0.507657,
+      "is_rural": -0.068915,
+      "in_workforce": 0.342861,
+      "owns_mobile": 0.286351,
+      "has_internet": 1.170321,
+      "has_debit_card": 2.835424,
+      "saved_formal": 0.52065,
+      "received_wages_account": 0.51322,
+      "received_transfers_account": 0.4168
+    }
+  }
+}

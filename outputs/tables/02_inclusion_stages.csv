@@ -1,0 +1,6 @@
+inclusion_stage,count,unweighted_pct,weighted_pct,se_pct,ci_low,ci_high
+1. Unbanked,628,20.93,22.47,0.9,20.72,24.23
+2a. Account Holder (Dormant),822,27.4,27.44,0.94,25.59,29.29
+2b. Account Holder (Cash/Traditional Active),454,15.13,15.16,0.76,13.67,16.65
+3. Non-Merchant Digital User,685,22.83,23.03,0.9,21.27,24.79
+4. Digital Merchant Payer,411,13.7,11.9,0.66,10.62,13.19
